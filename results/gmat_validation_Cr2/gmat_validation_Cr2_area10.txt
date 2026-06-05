@@ -1,0 +1,9 @@
+----------------------------------------
+TRAJECTORY ANALYSIS:
+Initial distance: 1000.00 m
+Final distance:   1098.91 m
+Minimum distance (Periapside): 380.34 m
+Maximum distance (Apoapside):  1151.58 m
+Cumulative swept angle: 3002.6°
+Total completed revolutions: 8.34
+----------------------------------------

@@ -1,0 +1,33 @@
+=================================================================
+ MISSION GNC & PROPULSION REPORT 
+=================================================================
+
+--- 1. HARDWARE PEAK AUTHORITY (Includes Margin: x1.5) ---
+    (Peak values do not scale with mission duration)
+ -> Max Thruster Output Required : 6.99205e-02 N
+ -> Max Reaction Wheel Torque    : 2.18075e-02 Nm
+ -> Max Momentum Storage Req.    : 9.57985e-02 Nms
+
+--- 2. SIMULATION GROUND TRUTH (0.83 Days Simulated) ---
+ -> Actual Delta-V Consumed      : 0.98856 m/s
+ -> Actual Propellant Burned     : 0.05034 kg
+ -> Actual RCS Desat Events      : 10 times
+
+--- 3. MISSION EXTRAPOLATION (180 Days Target) ---
+    (Secular projection based on steady-state rates)
+ -> Estimated Total Delta-V      : 197.589 m/s
+ -> Estimated Total Propellant   : 10.059 kg
+ -> Estimated RCS Desat Events   : 2160 times
+
+--- 4. PROPULSION SIZING (HARDWARE SPECIFICATIONS) ---
+    (Data extracted for actual thruster procurement)
+ [MAIN ENGINE - TRANSLATION & HOVERING]
+ -> Steady-State Avg Thrust    : 10.00 mN
+ -> Min Throttle Resolution    : 10.00 mN  (If Electric/Proportional)
+ -> Min Impulse Bit (MIB)      : 1.0000 mN*s (If Pulsed, assuming 10Hz/0.1s valve)
+
+ [RCS - REACTION WHEEL DESATURATION]
+ -> Max Momentum to Dump       : 0.04433 Nms
+ -> Torque Required (2.0s burn): 0.02217 Nm
+ -> Min RCS Thrust Required    : 147.77 mN  (Assuming 0.15m lever arm)
+=================================================================

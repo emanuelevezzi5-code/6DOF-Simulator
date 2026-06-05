@@ -1,0 +1,16 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+venv/
+
+# Ignore MATLAB temporary files and backups
+*.asv
+*.slxc
+*.m~
+
+# Ignore generated plots and heavy simulation datasets
+*.png
+*.pdf
+*.mat
+*.csv
+*.dat

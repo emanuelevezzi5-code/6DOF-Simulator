@@ -1,0 +1,34 @@
+
+[WARNING] Simulated time is less than one asteroid rotation (3.725 h).
+Extrapolation might miss periodic environmental perturbations!
+
+=================================================================
+ MISSION GNC & PROPULSION REPORT 
+=================================================================
+
+--- 1. HARDWARE PEAK AUTHORITY (Includes Margin: x1.5) ---
+    (Peak values do not scale with mission duration)
+ -> Max Thruster Output Required : 7.50000e-02 N
+ -> Max Reaction Wheel Torque    : 1.47625e-02 Nm
+ -> Max Momentum Storage Req.    : 7.41000e-02 Nms
+
+--- 2. SIMULATION GROUND TRUTH (0.08 Days Simulated) ---
+ -> Actual Delta-V Consumed      : 0.28969 m/s
+ -> Actual Propellant Burned     : 0.01476 kg
+ -> Actual RCS Desat Events      : 20 times
+
+--- 3. MISSION EXTRAPOLATION (180 Days Target) ---
+    (Secular projection based on steady-state rates)
+ -> Estimated Total Delta-V      : 688.456 m/s
+ -> Estimated Total Propellant   : 35.088 kg
+ -> Estimated RCS Desat Events   : 43260 times
+
+--- 4. PROPULSION SIZING (HARDWARE SPECIFICATIONS) ---
+    (Data extracted for actual thruster procurement)
+ [MAIN ENGINE] No stable continuous thrust phase detected (Bang-Bang or Ballistic).
+
+ [RCS - REACTION WHEEL DESATURATION]
+ -> Max Momentum to Dump       : 0.04940 Nms
+ -> Torque Required (2.0s burn): 0.02470 Nm
+ -> Min RCS Thrust Required    : 164.67 mN  (Assuming 0.15m lever arm)
+=================================================================
